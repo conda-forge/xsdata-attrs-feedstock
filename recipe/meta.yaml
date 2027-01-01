@@ -4,7 +4,7 @@
 
 package:
   name: {{ name|lower }}
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xsdata_attrs-{{ version }}.tar.gz
@@ -19,10 +19,11 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
+    - setuptools >=77.0.0
   run:
-    - attrs >=19.2.0
+    - attrs >=22.2.0
     - python >={{ python_min }}
-    - xsdata >=24.5
+    - xsdata >=26.11
 
 test:
   requires:
@@ -35,13 +36,11 @@ test:
 
 about:
   home: https://github.com/tefra/xsdata-attrs
-  summary: xsdata attrs plugin
+  summary: Generate attrs classes from XML schemas, and read and write XML and JSON with them
   description: |
     xsData is a complete XML data binding library for python allowing
     developers to access and use XML and JSON documents as simple objects rather
     than using DOM.
-
-    Now powered by attrs!
   dev_url: https://github.com/tefra/xsdata-attrs
   doc_url: https://xsdata-attrs.readthedocs.io
   license: MIT
