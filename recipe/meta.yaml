@@ -37,10 +37,6 @@ test:
 about:
   home: https://github.com/tefra/xsdata-attrs
   summary: Generate attrs classes from XML schemas, and read and write XML and JSON with them
-  description: |
-    xsData is a complete XML data binding library for python allowing
-    developers to access and use XML and JSON documents as simple objects rather
-    than using DOM.
   dev_url: https://github.com/tefra/xsdata-attrs
   doc_url: https://xsdata-attrs.readthedocs.io
   license: MIT
